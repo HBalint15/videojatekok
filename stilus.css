@@ -1,0 +1,64 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background-image: url("kepek/dark-background-abstract-background-network-3d-background-3840x2160-8324.png");
+  background-color: rgb(255, 255, 255);
+  color: rgb(255, 255, 255);
+  font-family: Arial, sans-serif;
+}
+.tarolo {
+  max-width: 1000px;
+  margin: auto;
+}
+.tartalom {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+img {
+  width: 100%;
+  border: 10px solid rgb(50, 48, 48);
+  border-radius: 15%;
+  padding: 10px;
+}
+a {
+  text-align: center;
+  color: lightgray;
+  text-decoration: none;
+  padding: 10px;
+  border: 10px solid gray;
+  border-radius: 25%;
+  background-color: rgb(50, 48, 48);
+}
+h1 {
+  text-align: center;
+  font-size: 50px;
+  text-indent: 30px;
+  text-transform: uppercase;
+  padding: 20px;
+}
+h2 {
+  padding: 20px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  background-color: darkgray;
+  border-radius: 5%;
+}
+p {
+  text-align: justify;
+  font-size: 15px;
+  font-family: Rockwell;
+}
+.menu {
+    margin-bottom: 20px;
+    height: 50px;
+    background-color: white;
+    display: grid;
+    grid-template-columns: 200px 200px 200px;
+}
+@media screen and (max-width: 600px) {
+    .tartalom {
+        grid-template-columns: 1fr;
+    }
+}
